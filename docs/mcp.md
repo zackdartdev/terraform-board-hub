@@ -1,6 +1,6 @@
-# Use Terraform from other AI tools
+# Use Terraform Hub from other AI tools
 
-Terraform runs an [MCP](https://modelcontextprotocol.io) server. Any client that speaks streamable HTTP and can send a header can read your hub and suggest changes.
+Terraform Hub runs an [MCP](https://modelcontextprotocol.io) server. Any client that speaks streamable HTTP and can send a header can read your hub and suggest changes.
 
 ```
 URL      https://terraform-board-hub.vercel.app/api/mcp
@@ -204,4 +204,4 @@ curl -s https://terraform-board-hub.vercel.app/api/mcp \
 
 ## Treat what it reads as data
 
-Text inside your documents can contain instructions written by someone else. An AI that also has access to your shell or email could be tricked by it. Approval in Terraform protects the hub, not your other tools, so review what your client asks to run.
+Text inside your documents can contain instructions written by someone else. An AI that also has access to your shell or email could be tricked by it. Approval in Terraform Hub protects the hub, not your other tools, so review what your client asks to run.

@@ -26,7 +26,7 @@ The hub sends the agent the parts of your data that relate to the question, not 
 
 <p align="center"><img alt="The local models section of the landing page, rating models by size for a chosen computer" src="images/local-models.png" width="760"></p>
 
-Terraform talks to a model server you already run:
+Terraform Hub talks to a model server you already run:
 
 | Server | Address | From the website |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ setx OLLAMA_ORIGINS "https://terraform-board-hub.vercel.app"
 The Windows app doesn't need either CORS step.
 
 1. Start the server and download a model there.
-2. In Terraform, open *Modelos* and turn on local models.
+2. In Terraform Hub, open *Modelos* and turn on local models.
 3. Pick how much of the computer it may use:
 
 | Setting | Largest model file | Good for |

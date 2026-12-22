@@ -1,4 +1,4 @@
-TERRAFORM LICENSE
+TERRAFORM HUB LICENSE
 Copyright (c) 2026 ZackLab. All rights reserved.
 
 This repository holds material under two licenses.
@@ -12,7 +12,7 @@ text is in LICENSES/Apache-2.0.txt:
   - everything under docs/, except docs/images/
   - README.md, CHANGELOG.md, SECURITY.md and INSTALL_FOR_AGENTS.md
 
-B. TERRAFORM APP LICENSE
+B. TERRAFORM HUB APP LICENSE
 
 Everything else is covered by the terms below. That includes the hosted service at
 terraform-board-hub.vercel.app, the Windows and Android builds published in the

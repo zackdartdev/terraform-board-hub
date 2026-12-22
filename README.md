@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://terraform-board-hub.vercel.app/apresentacao"><img alt="Terraform landing page: the headline says drop the mess, get a plan, above five samurai mascots" src="docs/images/landing.png" width="860"></a>
+  <a href="https://terraform-board-hub.vercel.app/apresentacao"><img alt="Terraform Hub landing page: the headline says drop the mess, get a plan, above five samurai mascots" src="docs/images/landing.png" width="860"></a>
 </p>
 
-# Terraform
+# Terraform Hub
 
 > A project hub that turns loose notes into tasks, deadlines and decisions.
 > Bring the AI you already pay for, run one on your own machine, or use none at all.
@@ -22,7 +22,7 @@ The interface is in Brazilian Portuguese. These docs are in English.
 
 Project tools want you to be organized before you open them. You pick a board, a column, a label and a due date, and by then the idea is gone. AI chats have the opposite problem: you can dump anything in, but nothing stays. Tomorrow you explain the project again.
 
-Terraform sits between the two. You write the way you think. The hub sorts it into tasks, calendar, notes and decisions, and asks before it changes anything.
+Terraform Hub sits between the two. You write the way you think. The hub sorts it into tasks, calendar, notes and decisions, and asks before it changes anything.
 
 Three choices shape the rest:
 
@@ -53,8 +53,8 @@ You can start in the browser with nothing to install: [create an account](https:
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| Windows 10/11, 64-bit | `Terraform-Setup-0.3.0.exe` | Installs for your user. No administrator prompt. |
-| Android 8 or newer, arm64 | `Terraform-0.3.0.apk` | Opens on Mind, which works offline. |
+| Windows 10/11, 64-bit | `Terraform-Hub-Setup-0.3.0.exe` | Installs for your user. No administrator prompt. |
+| Android 8 or newer, arm64 | `Terraform-Hub-0.3.0.apk` | Opens on Mind, which works offline. |
 | macOS, Linux, iPhone | none | Use the website. |
 
 Get both from [Releases](https://github.com/zackdartdev/terraform-board-hub/releases). They are **previews**. The Windows installer has no code-signing certificate, so SmartScreen will warn you. The APK carries a test signature, so moving to the final version will require a reinstall. Check the SHA-256 before opening either one: [docs/install.md](docs/install.md) shows how.
@@ -63,9 +63,9 @@ Get both from [Releases](https://github.com/zackdartdev/terraform-board-hub/rele
 
 There are two directions, and they are easy to mix up.
 
-**A model inside Terraform.** Paste a key under *Modelos* and the agents use it. Anthropic, OpenAI, Google, OpenRouter, DeepSeek, xAI and Mistral are supported, and so are LM Studio and Ollama without a key. See [docs/models.md](docs/models.md).
+**A model inside Terraform Hub.** Paste a key under *Modelos* and the agents use it. Anthropic, OpenAI, Google, OpenRouter, DeepSeek, xAI and Mistral are supported, and so are LM Studio and Ollama without a key. See [docs/models.md](docs/models.md).
 
-**Terraform inside your AI tool.** Create a key under *Conexões*, and your editor or CLI reads the hub over MCP:
+**Terraform Hub inside your AI tool.** Create a key under *Conexões*, and your editor or CLI reads the hub over MCP:
 
 ```bash
 export TERRAFORM_HUB_KEY="tfm_..."

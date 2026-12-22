@@ -1,7 +1,7 @@
 THIRD-PARTY NOTICES
 
-The Terraform apps for Windows and Android include or adapt the open source components below.
-Each one stays under its own license. The Terraform app license does not change those terms.
+The Terraform Hub apps for Windows and Android include or adapt the open source components below.
+Each one stays under its own license. The Terraform Hub app license does not change those terms.
 
 1. COMPONENTS
 

@@ -1,11 +1,11 @@
 ---
 name: terraform-hub
-description: Read and suggest changes in the user's Terraform project hub by ZackLab (terraform-board-hub.vercel.app) through its MCP server. Use when the user asks about their tasks, board, calendar, deadlines, project documents, goals or monthly finances in Terraform, or wants to turn a plan, meeting or conversation into tasks, events, notes or an architecture diagram there. Also use when a request mentions resumo_do_hub, listar_tarefas or propor_mudanca. Not for HashiCorp Terraform, .tf files, infrastructure as code or cloud provisioning.
+description: Read and suggest changes in the user's Terraform Hub, a project hub by ZackLab (terraform-board-hub.vercel.app), through its MCP server. Use when the user asks about their tasks, board, calendar, deadlines, project documents, goals or monthly finances in Terraform Hub, or wants to turn a plan, meeting or conversation into tasks, events, notes or an architecture diagram there. Also use when a request mentions resumo_do_hub, listar_tarefas or propor_mudanca. Not for HashiCorp Terraform, .tf files, infrastructure as code or cloud provisioning.
 license: Apache-2.0
-compatibility: Requires the Terraform hub MCP server (streamable HTTP) and a key created under Conexões
+compatibility: Requires the Terraform Hub MCP server (streamable HTTP) and a key created under Conexões
 ---
 
-# Terraform hub
+# Terraform Hub
 
 A personal project hub: board, calendar, documents, goals, finances and notes. You can read it freely. Every change is a **suggestion** that the user approves inside the hub.
 

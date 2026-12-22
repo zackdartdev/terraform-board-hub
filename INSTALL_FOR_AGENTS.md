@@ -1,6 +1,6 @@
-# Connecting Terraform (instructions for AI agents)
+# Connecting Terraform Hub (instructions for AI agents)
 
-Your user asked you to connect their Terraform hub. This is ZackLab's project hub, **not** HashiCorp Terraform. Don't look for `.tf` files or a `terraform` binary.
+Your user asked you to connect their Terraform Hub. This is ZackLab's project hub, **not** HashiCorp Terraform. Don't look for `.tf` files or a `terraform` binary.
 
 1. **Ask the user to create a key.** They sign in at <https://terraform-board-hub.vercel.app>, open **Conexões**, name the connection after this tool, choose whether it may suggest changes, and click **Criar chave**. The key starts with `tfm_` and is shown once.
 

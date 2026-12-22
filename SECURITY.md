@@ -6,7 +6,7 @@ Email **contato.zacklab@gmail.com** with "Security" in the subject. Please don't
 
 Include what you did, what happened, and what someone could gain from it. A short list of steps beats a scanner report.
 
-Terraform is run by a very small team, so there is no guaranteed response time and no paid bounty. You will get a human answer, and credit in the changelog if you want it.
+Terraform Hub is run by a very small team, so there is no guaranteed response time and no paid bounty. You will get a human answer, and credit in the changelog if you want it.
 
 ## Ground rules
 
