@@ -1,6 +1,6 @@
 # Privacy
 
-This page describes how the product behaves. The terms shown when you install the app also apply.
+This page describes how the product behaves. The [privacy policy](https://terraform-board-hub.vercel.app/privacidade) and the [terms of use](https://terraform-board-hub.vercel.app/termos) also apply. Both are in Portuguese.
 
 ## Where things live
 

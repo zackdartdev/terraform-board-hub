@@ -53,8 +53,8 @@ You can start in the browser with nothing to install: [create an account](https:
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| Windows 10/11, 64-bit | `Terraform-Hub-Setup-0.3.0.exe` | Installs for your user. No administrator prompt. |
-| Android 8 or newer, arm64 | `Terraform-Hub-0.3.0.apk` | Opens on Mind, which works offline. |
+| Windows 10/11, 64-bit | `Terraform-Hub-Setup-0.3.1.exe` | Installs for your user. No administrator prompt. |
+| Android 8 or newer, arm64 | `Terraform-Hub-0.3.1.apk` | Opens on Mind, which works offline. |
 | macOS, Linux, iPhone | none | Use the website. |
 
 Get both from [Releases](https://github.com/zackdartdev/terraform-board-hub/releases). They are **previews**. The Windows installer has no code-signing certificate, so SmartScreen will warn you. The APK carries a test signature, so moving to the final version will require a reinstall. Check the SHA-256 before opening either one: [docs/install.md](docs/install.md) shows how.

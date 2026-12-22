@@ -108,7 +108,7 @@ Only `title` is required. Defaults: `group` "Geral", `project` "hub", `priority`
 ### Reply
 
 ```json
-{ "situacao": "aguardando aprovação", "aviso": "Nada mudou ainda. A pessoa precisa aprovar em Conexões, no Terraform." }
+{ "situacao": "aguardando aprovação", "aviso": "Nada mudou ainda. A pessoa precisa aprovar em Conexões, no Terraform Hub." }
 ```
 
 It means the suggestion is queued. It doesn't mean it was accepted.

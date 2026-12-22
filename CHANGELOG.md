@@ -2,6 +2,17 @@
 
 Dates are in ISO format. App versions follow the Windows and Android builds. The website is updated continuously.
 
+## 0.3.1 (preview), 2026-12-22
+
+### Changed
+
+- The product is called Terraform Hub everywhere: website, Windows app, installer, shortcuts and Android app.
+- Updating on Windows replaces the old "Terraform" shortcuts and startup entry.
+
+### Added
+
+- [Privacy policy](https://terraform-board-hub.vercel.app/privacidade) and [terms of use](https://terraform-board-hub.vercel.app/termos) on the website, in Portuguese.
+
 ## 0.3.0 (preview), 2026-12-22
 
 First public release.

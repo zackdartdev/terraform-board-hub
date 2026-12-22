@@ -9,7 +9,7 @@ Each release has a `SHA256SUMS.txt`. Until the builds are properly signed, the h
 Windows, in PowerShell:
 
 ```powershell
-Get-FileHash .\Terraform-Hub-Setup-0.3.0.exe -Algorithm SHA256
+Get-FileHash .\Terraform-Hub-Setup-0.3.1.exe -Algorithm SHA256
 ```
 
 Linux or Git Bash:
@@ -24,7 +24,7 @@ If the value differs, delete the file and download it again from [Releases](http
 
 Requires 64-bit Windows 10 or 11.
 
-1. Run `Terraform-Hub-Setup-0.3.0.exe`.
+1. Run `Terraform-Hub-Setup-0.3.1.exe`.
 2. SmartScreen shows "Windows protected your PC", because the installer has no code-signing certificate yet. If the hash matched, choose **More info**, then **Run anyway**.
 3. Pick the folder and shortcuts. It installs for your user and doesn't ask for an administrator.
 
@@ -40,7 +40,7 @@ What the app adds to the website:
 
 Requires Android 8 or newer on an arm64 phone.
 
-1. Download `Terraform-Hub-0.3.0.apk` on the phone and open it.
+1. Download `Terraform-Hub-0.3.1.apk` on the phone and open it.
 2. Android asks for permission to install from that browser or file manager. Allow it, install, then turn the permission off again.
 
 The app opens on Mind, your notes. Writing, search, links and the map work offline. Everything else opens the hub and needs a connection.
