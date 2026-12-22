@@ -1,0 +1,3 @@
+[mcp_servers.terraform-hub]
+url = "https://terraform-board-hub.vercel.app/api/mcp"
+bearer_token_env_var = "TERRAFORM_HUB_KEY"

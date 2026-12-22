@@ -1,0 +1,72 @@
+TERRAFORM LICENSE
+Copyright (c) 2026 ZackLab. All rights reserved.
+
+This repository holds material under two licenses.
+
+A. APACHE LICENSE 2.0
+
+The following files are licensed under the Apache License, Version 2.0. The full
+text is in LICENSES/Apache-2.0.txt:
+
+  - everything under skills/ and examples/
+  - everything under docs/, except docs/images/
+  - README.md, CHANGELOG.md, SECURITY.md and INSTALL_FOR_AGENTS.md
+
+B. TERRAFORM APP LICENSE
+
+Everything else is covered by the terms below. That includes the hosted service at
+terraform-board-hub.vercel.app, the Windows and Android builds published in the
+Releases of this repository, their screens, artwork, mascots, texts and prompts, and
+the images in docs/images/ (together, the "App").
+
+1. What you may do. ZackLab grants you a personal, non-exclusive, non-transferable,
+   revocable license to install and use the App, for personal use or for your own
+   work or business, within the limits of your account's plan.
+
+2. What you may not do. Unless ZackLab agrees in writing, you may not:
+   a) sell, rent, sublicense or charge others for access to the App;
+   b) redistribute, repackage or mirror the builds. Linking to the official
+      Releases page is fine;
+   c) offer the App, or a modified copy of it, as your own product or service;
+   d) modify, decompile or reverse engineer the App, except where the law allows it
+      despite this limit, or where the license of an open source component gives
+      you that right for that component;
+   e) bypass plan limits, access controls or security measures;
+   f) remove copyright, license or attribution notices.
+
+3. Your content. What you create in the App is yours. ZackLab claims no ownership
+   over it and processes it only to run the service.
+
+4. Outside AI. Models and services that you connect are governed by the terms of
+   their own providers. You pay them directly.
+
+5. Names. This license gives no right to use the ZackLab name, logos or mascots,
+   except to refer to the App truthfully.
+
+6. Open source components. The App includes third-party components under their own
+   licenses, listed in THIRD_PARTY_NOTICES.txt. Nothing here limits the rights those
+   licenses give you.
+
+7. Previews. Versions marked as preview or pre-release may contain defects, change
+   or stop working.
+
+8. Paid plans. Features and prices may change. A change does not affect a period
+   that you have already paid for.
+
+9. Ending. This license ends if you break it and do not fix the breach after notice.
+   You may stop at any time by uninstalling the App and asking for your account to
+   be deleted.
+
+10. Warranty and liability. TO THE EXTENT THE LAW ALLOWS, THE APP IS PROVIDED "AS
+    IS", WITHOUT WARRANTIES OF ANY KIND, AND ZACKLAB IS NOT LIABLE FOR INDIRECT OR
+    CONSEQUENTIAL DAMAGES, LOST PROFITS OR LOST DATA. Nothing in this license reduces
+    rights that cannot be waived, including those under the Brazilian Consumer
+    Defense Code (Law 8.078/1990).
+
+11. Law. Brazilian law applies. Consumers may bring a claim in the courts of the
+    place where they live.
+
+The terms shown by the Windows installer also apply to that build. If they conflict
+with this file, the terms more favorable to the user prevail.
+
+Commercial licensing, resale or partnerships: contato.zacklab@gmail.com

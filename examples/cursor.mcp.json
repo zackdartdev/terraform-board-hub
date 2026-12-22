@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "terraform-hub": {
+      "url": "https://terraform-board-hub.vercel.app/api/mcp",
+      "headers": { "Authorization": "Bearer ${env:TERRAFORM_HUB_KEY}" }
+    }
+  }
+}
